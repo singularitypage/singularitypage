@@ -5,7 +5,6 @@
 ## Сайты
 
 - [Singularity](https://github.com/singularitypage/Singularity) — официальный сайт цикла «Сингулярность» Артура Шакирова.
-- [FinalHoursOfSingularity](https://github.com/singularitypage/FinalHoursOfSingularity) — сайт-компаньон книги.
 - [ArtishaVPN-Site](https://github.com/singularitypage/ArtishaVPN-Site) — отдельный сайт и личный кабинет ArtishaVPN.
 
 ## ПО — ArtishaSoft
